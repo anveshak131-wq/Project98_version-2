@@ -88,3 +88,4 @@ const ArticleResults = ({ articles }) => {
 };
 
 export default ArticleResults;
+

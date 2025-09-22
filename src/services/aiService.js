@@ -157,3 +157,4 @@ export const integrateWithOpenAI = async (query, subject, difficulty) => {
   console.log('Real AI integration would be implemented here');
   return [];
 };
+
